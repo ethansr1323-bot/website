@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Hub</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090b12; --panel:#131827; --text:#f5f7ff; --muted:#a8b0c7; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,sans-serif; color:var(--text); background:radial-gradient(circle at top,#27345c 0,#090b12 48%); }
+    main { width:min(1120px,calc(100% - 40px)); margin:auto; padding:72px 0 56px; }
+    .eyebrow { color:#8fa7ff; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:10px 0 12px; font-size:clamp(2.5rem,7vw,5rem); line-height:.95; letter-spacing:-.06em; }
+    .intro { max-width:600px; margin:0 0 42px; color:var(--muted); font-size:1.08rem; line-height:1.6; }
+    .games { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .card { min-height:330px; display:flex; flex-direction:column; overflow:hidden; border:1px solid #2a3452; border-radius:22px; background:linear-gradient(160deg,#18213a,#0e1220); box-shadow:0 20px 60px #0004; transition:transform .2s,border-color .2s; }
+    .card:hover { transform:translateY(-6px); border-color:#8fa7ff; }
+    .preview { min-height:165px; padding:24px; display:flex; align-items:end; position:relative; overflow:hidden; }
+    .preview::after { content:""; position:absolute; inset:0; background:linear-gradient(135deg,#fff2,transparent 45%,#0005); }
+    .preview span { position:relative; z-index:1; font-size:3.5rem; font-weight:900; letter-spacing:-.08em; }
+    .isaac { background:linear-gradient(135deg,#4f2f66,#d27b49); }
+    .geometry { background:linear-gradient(135deg,#106b7a,#4930ad); }
+    .ddnet { background:linear-gradient(135deg,#8a431f,#d6a33b); }
+    .content { display:flex; flex:1; flex-direction:column; padding:22px; }
+    h2 { margin:0 0 8px; font-size:1.35rem; }
+    p { margin:0; color:var(--muted); line-height:1.5; }
+    a { margin-top:auto; padding-top:20px; color:#b8c6ff; font-weight:800; text-decoration:none; }
+    a:hover { color:white; }
+    @media (max-width:780px) { main { padding-top:48px; } .games { grid-template-columns:1fr; } .card { min-height:260px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">ethansr1323-bot / website</div>
+    <h1>Choose a game.</h1>
+    <p class="intro">A simple home page for the browser games collection. Pick a page below to start playing.</p>
+    <section class="games" aria-label="Game pages">
+      <article class="card">
+        <div class="preview isaac"><span>ISAAC</span></div>
+        <div class="content"><h2>The Binding of Isaac</h2><p>Explore the basement in this browser-based adventure.</p><a href="/tboi">Open page →</a></div>
+      </article>
+      <article class="card">
+        <div class="preview geometry"><span>GD</span></div>
+        <div class="content"><h2>Geometry Dash</h2><p>Jump, fly and survive the beat in Geometry Dash.</p><a href="/gd">Open page →</a></div>
+      </article>
+      <article class="card">
+        <div class="preview ddnet"><span>DD</span></div>
+        <div class="content"><h2>DDNet</h2><p>Team up and take on challenging platforming maps.</p><a href="/ddnet">Open page →</a></div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
