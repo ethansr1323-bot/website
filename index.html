@@ -1,53 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Game Hub</title>
-  <style>
-    :root { color-scheme: dark; --bg:#090b12; --panel:#131827; --text:#f5f7ff; --muted:#a8b0c7; }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; font-family:Inter,system-ui,sans-serif; color:var(--text); background:radial-gradient(circle at top,#27345c 0,#090b12 48%); }
-    main { width:min(1120px,calc(100% - 40px)); margin:auto; padding:72px 0 56px; }
-    .eyebrow { color:#8fa7ff; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
-    h1 { margin:10px 0 12px; font-size:clamp(2.5rem,7vw,5rem); line-height:.95; letter-spacing:-.06em; }
-    .intro { max-width:600px; margin:0 0 42px; color:var(--muted); font-size:1.08rem; line-height:1.6; }
-    .games { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-    .card { min-height:330px; display:flex; flex-direction:column; overflow:hidden; border:1px solid #2a3452; border-radius:22px; background:linear-gradient(160deg,#18213a,#0e1220); box-shadow:0 20px 60px #0004; transition:transform .2s,border-color .2s; }
-    .card:hover { transform:translateY(-6px); border-color:#8fa7ff; }
-    .preview { min-height:165px; padding:24px; display:flex; align-items:end; position:relative; overflow:hidden; }
-    .preview::after { content:""; position:absolute; inset:0; background:linear-gradient(135deg,#fff2,transparent 45%,#0005); }
-    .preview span { position:relative; z-index:1; font-size:3.5rem; font-weight:900; letter-spacing:-.08em; }
-    .isaac { background:linear-gradient(135deg,#4f2f66,#d27b49); }
-    .geometry { background:linear-gradient(135deg,#106b7a,#4930ad); }
-    .ddnet { background:linear-gradient(135deg,#8a431f,#d6a33b); }
-    .content { display:flex; flex:1; flex-direction:column; padding:22px; }
-    h2 { margin:0 0 8px; font-size:1.35rem; }
-    p { margin:0; color:var(--muted); line-height:1.5; }
-    a { margin-top:auto; padding-top:20px; color:#b8c6ff; font-weight:800; text-decoration:none; }
-    a:hover { color:white; }
-    @media (max-width:780px) { main { padding-top:48px; } .games { grid-template-columns:1fr; } .card { min-height:260px; } }
-  </style>
-</head>
-<body>
-  <main>
-    <div class="eyebrow">ethansr1323-bot / website</div>
-    <h1>Choose a game.</h1>
-    <p class="intro">A simple home page for the browser games collection. Pick a page below to start playing.</p>
-    <section class="games" aria-label="Game pages">
-      <article class="card">
-        <div class="preview isaac"><span>ISAAC</span></div>
-        <div class="content"><h2>The Binding of Isaac</h2><p>Explore the basement in this browser-based adventure.</p><a href="/tboi">Open page →</a></div>
-      </article>
-      <article class="card">
-        <div class="preview geometry"><span>GD</span></div>
-        <div class="content"><h2>Geometry Dash</h2><p>Jump, fly and survive the beat in Geometry Dash.</p><a href="/gd">Open page →</a></div>
-      </article>
-      <article class="card">
-        <div class="preview ddnet"><span>DD</span></div>
-        <div class="content"><h2>DDNet</h2><p>Team up and take on challenging platforming maps.</p><a href="/ddnet">Open page →</a></div>
-      </article>
-    </section>
-  </main>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Game Select</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1f8;--paper:#383348;--muted:#847c91;--line:#e8dfeb;--acid:#b9d9a8}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg)}body{color:var(--paper);font-family:'Space Grotesk',Arial,sans-serif;background:radial-gradient(circle at 50% 40%,#fff8 0,transparent 55%),var(--bg)}.launcher{max-width:1240px;min-height:100vh;margin:auto;padding:30px clamp(22px,6vw,88px) 22px;display:flex;flex-direction:column}.topline,.bottomline{display:flex;justify-content:space-between;align-items:center;font:10px 'DM Mono',monospace;letter-spacing:.13em}.brand{color:var(--paper);text-decoration:none;font-weight:600;letter-spacing:.12em}.brand-mark{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:10px;background:var(--acid);color:#242a28;font:bold 16px 'Space Grotesk';transform:rotate(-5deg)}.brand-dot{color:#9fbd8c}.status{color:#9290a0}.status i{display:inline-block;width:6px;height:6px;margin-right:8px;border-radius:50%;background:#a8cc91}.selection{width:100%;max-width:1200px;margin:auto;padding:54px 0 36px}.heading-row{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px}.eyebrow{margin:0 0 13px;color:#9a9cac;font:11px 'DM Mono';letter-spacing:.15em}.eyebrow span{color:#9fbd8c}h1{margin:0;font-size:clamp(42px,6.3vw,78px);line-height:.94;letter-spacing:-.07em;font-weight:600}h1 em{color:#a6c994;font-style:normal}.heading-note{color:#9791a1;font:10px/1.6 'DM Mono';letter-spacing:.1em}.note-cross{font-size:27px;color:#b8acbe}.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.game-card{--accent:#e7aebe;display:block;padding:8px 8px 0;color:var(--paper);text-decoration:none;border:1px solid #e9dfeb;border-radius:18px;background:#fffdfd;box-shadow:0 5px 18px #523d5f0e;transition:.3s ease}.card-gd{--accent:#94d6df}.card-ddnet{--accent:#edc28e}.game-card:hover,.game-card:focus-visible{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 12px 28px #523d5f1f;outline:none}.thumb-wrap{position:relative;overflow:hidden;aspect-ratio:1.58;border-radius:11px;background:#ede8f1}.thumb-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s}.game-card:hover img{transform:scale(1.045)}.image-wash{position:absolute;inset:0;background:linear-gradient(180deg,#120e180f,transparent 55%,#120e1814)}.card-index{position:absolute;top:11px;left:12px;color:#fff;font:10px 'DM Mono';text-shadow:0 1px 5px #0007}.open-icon{position:absolute;right:10px;top:10px;width:29px;height:29px;display:grid;place-items:center;border:1px solid #fffc;border-radius:50%;background:#fffC;color:var(--paper)}.game-card:hover .open-icon{background:var(--accent)}.card-info{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:84px;padding:13px 8px 9px}.genre{display:block;margin-bottom:5px;color:var(--muted);font:9px 'DM Mono';letter-spacing:.09em}h2{margin:0;font-size:clamp(16px,1.8vw,22px);letter-spacing:-.045em}.play-word{color:#81788d;font:9px 'DM Mono';letter-spacing:.1em}.play-word b{color:#867c92;font-size:15px;font-weight:400}.bottomline{color:#92899b;border-top:1px solid var(--line);padding-top:15px}.bottomline b{color:#9fbd8c;font-size:14px;font-weight:400}@media(max-width:620px){.launcher{padding:22px 18px 18px}.heading-note{display:none}.game-grid{grid-template-columns:1fr;gap:14px}.game-card{display:grid;grid-template-columns:38% 1fr;padding:7px}.thumb-wrap{aspect-ratio:1.35}.card-info{min-height:0;padding:8px 11px}.genre{font-size:8px}h2{font-size:clamp(16px,4.5vw,21px)}.bottomline{font-size:8px}}
+</style></head>
+<body><main class="launcher"><header class="topline"><a class="brand" href="/"><span class="brand-mark">W</span>WEEOPWEX<span class="brand-dot">.</span>UK</a><span class="status"><i></i>ONLINE / 03 GAMES</span></header><section class="selection"><div class="heading-row"><div><p class="eyebrow">SELECT YOUR <span>DESTINATION</span></p><h1>Game <em>Select</em></h1></div><div class="heading-note"><span class="note-cross">×</span> BROWSER ARCADE<br>EDITION 01</div></div><div class="game-grid">
+<a class="game-card" href="/tboi" aria-label="Play The Binding of Isaac"><div class="thumb-wrap"><img src="uploads/image.webp" alt="The Binding of Isaac: Repentance title screen"><span class="card-index">01</span><span class="open-icon">↗</span><span class="image-wash"></span></div><div class="card-info"><div><span class="genre">DUNGEON CRAWLER</span><h2>The Binding of Isaac</h2></div><span class="play-word">PLAY <b>↗</b></span></div></a>
+<a class="game-card card-gd" href="/gd" aria-label="Play Geometry Dash"><div class="thumb-wrap"><img src="uploads/image-2.webp" alt="Geometry Dash gameplay"><span class="card-index">02</span><span class="open-icon">↗</span><span class="image-wash"></span></div><div class="card-info"><div><span class="genre">RHYTHM PLATFORMER</span><h2>Geometry Dash</h2></div><span class="play-word">PLAY <b>↗</b></span></div></a>
+<a class="game-card card-ddnet" href="/ddnet" aria-label="Play DDNet"><div class="thumb-wrap"><img src="uploads/image-3.webp" alt="DDRace Network gameplay"><span class="card-index">03</span><span class="open-icon">↗</span><span class="image-wash"></span></div><div class="card-info"><div><span class="genre">ONLINE PLATFORMER</span><h2>DDNet</h2></div><span class="play-word">PLAY <b>↗</b></span></div></a></div></section><footer class="bottomline"><span>WEEOPWEX.UK <b>↗</b></span><span>BUILT FOR THE BROWSER <b>✦</b></span></footer></main></body></html>
