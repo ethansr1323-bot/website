@@ -2,6 +2,11 @@ import wasm from 'vite-plugin-wasm'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  // The editor is hosted from the /mew subdirectory of weeopwex.uk.
+  app: {
+    baseURL: '/mew/'
+  },
+
   modules: [
     '@nuxt/eslint',
     '@nuxt/ui'

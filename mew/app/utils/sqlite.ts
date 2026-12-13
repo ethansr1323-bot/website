@@ -7,7 +7,8 @@ async function initSQL(): Promise<SqlJsStatic> {
   if (!sqlPromise) {
     // Fetch the WASM binary ourselves to avoid Vite dev server
     // intercepting the request and returning the SPA HTML fallback
-    const wasmResponse = await fetch('/sql-wasm.wasm')
+    const baseURL = useRuntimeConfig().app.baseURL
+    const wasmResponse = await fetch(`${baseURL}sql-wasm.wasm`)
     if (!wasmResponse.ok) {
       throw new Error(`Failed to fetch sql-wasm.wasm: ${wasmResponse.status}`)
     }
